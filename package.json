@@ -1,0 +1,15 @@
+{
+  "name": "asher-bot-maker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Starter project for ASHER BOT Maker",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pino": "^9.6.0"
+  }
+}
